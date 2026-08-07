@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    border: 1px solid black;
+}
+.box{
+    background-color: lightpink;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 30px;
+    border-top: 20px solid purple;
+    border-bottom: 20px solid purple;
+}
+#greenbox{
+    border: 5px dashed yellow;
+    background-color: green;
+    color: white;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    margin:30px;
+    text-align: center;
+}
+#redbox{
+    border: none;
+    background-color: red;
+    padding-top:20px;
+    padding-bottom: 80px;
+    margin-left: 30px;
+    width: 400px;
+    color: white;
+    text-align: center;
+    margin-right: 20px;
+    border-right: 20px solid orange;
+}
+#bluebox{
+    border: 5px dotted black ;
+    background-color: blue;
+    text-align: center;
+    color: white;
+    margin: 50px auto 30px 30px;
+    width: 50%;
+}
+#colors{
+    margin: 20px;
+}
